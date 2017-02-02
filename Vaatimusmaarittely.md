@@ -52,7 +52,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-![](https://i.imgur.com/1SFfIqF.png)
+![](http://i.imgur.com/F6qdqCn.jpg)
 
 * [Profiili1](Profiili1)
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
