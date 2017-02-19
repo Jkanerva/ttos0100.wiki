@@ -2,4 +2,4 @@
 
 Sidosryhmiä ovat kaikki, ketkä vaikuttavat palvelun toimintaan (asiakkaat, ylläpitäjät, ohjaajat, arvioijat).
 
-* [Asiakas]()
+* [Asiakas]
