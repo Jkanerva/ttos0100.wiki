@@ -5,7 +5,7 @@
 
   * Matti Meikäläinen
   * Matti on 27 vuotias insinööri.
-  * Matti Jyväskylän keskustassa kerrostalossa. 
+  * Matti asuu Jyväskylän keskustassa. 
   * Hän opiskelee toista vuotta JAMK:issa. Matti on kiinnostunut koodaamisesta ja opinnot näyttäisivät sujuvan mallikaasti.
 
   * Arvo: Itsenäinen
