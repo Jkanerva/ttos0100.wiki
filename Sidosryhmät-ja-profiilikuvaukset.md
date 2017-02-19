@@ -4,9 +4,10 @@ Sidosryhmiä ovat kaikki, ketkä vaikuttavat palvelun toimintaan (asiakkaat, yll
 
 | Sidosryhmä | Kuvaus | Vastuu |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Kuka vastaa | 
+| Asiakas | Vaatimus? | Kuka vastaa | 
+| Ylläpito | Vaatimus? | Kuka vastaa |
+| Tilaaja | Vaatimus? | Kuka vastaa | 
+| Ohjaaja | Vaatimus? | Kuka vastaa | 
+| Arvioija | Vaatimus? | Kuka vastaa | 
 
 
