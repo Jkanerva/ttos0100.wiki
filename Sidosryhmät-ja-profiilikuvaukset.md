@@ -2,4 +2,5 @@
 
 Sidosryhmiä ovat kaikki, ketkä vaikuttavat palvelun toimintaan (asiakkaat, ylläpitäjät, ohjaajat, arvioijat).
 
-* [Asiakas]
+* Asiakas
+Palvelu on asiakkaita varten tehty ja palvelu on riippuvainen asiakkaista. Kannattavuuden ja palvelun kehittymisen kannalta asiakkaat ovat välttämättömiä.
