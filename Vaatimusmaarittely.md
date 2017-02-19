@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Tilaaja haluaa, että hänelle suunniteltaisiin opinnäytetyön arviointiin soveltuva järjestelmä.
+Vaatimusmäärittely opinnäytteiden tarkistus palvelulle.
 
 
 ### Palvelukuvaus
@@ -29,11 +29,11 @@ Oppilas syöttää järjestelmään opinnäytetyön aiheen, joka menee arvioitav
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo Saharin
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-Minä itse
+Jimi Kanerva
 
 ## Asiakastarina
 
