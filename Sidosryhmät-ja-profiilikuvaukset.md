@@ -7,7 +7,7 @@ Sidosryhmiä ovat kaikki, ketkä vaikuttavat palvelun toimintaan (asiakkaat, yll
 | Asiakas | Kysyntä | Hyvä palvelu | 
 | Arvioija | Tarkka arviointi | Kuka vastaa |
 | Ohjaaja | Opastus | Kuka vastaa |
-| Tilaaja | Vaatimus? | Kuka vastaa |  
-| Ylläpito | Vaatimus? | Kuka vastaa | 
+| Tilaaja | Palvelun hankinta | Kuka vastaa |  
+| Ylläpito | Palvelun hoito | Kuka vastaa | 
 
 
