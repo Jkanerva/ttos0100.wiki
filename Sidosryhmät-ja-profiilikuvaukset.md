@@ -2,11 +2,11 @@
 
 Sidosryhmiä ovat kaikki, ketkä vaikuttavat palvelun toimintaan (asiakkaat, ylläpitäjät, ohjaajat, arvioijat).
 
-| Sidosryhmä | Kuvaus | Vastuu |
+| Sidosryhmä | Panokset | Vastikkeet |
 |:-:|:-:|:-:|:-:|
-| Asiakas | Vaatimus? | Kuka vastaa | 
-| Arvioija | Vaatimus? | Kuka vastaa |
-| Ohjaaja | Vaatimus? | Kuka vastaa |
+| Asiakas | Kysyntä | Hyvä palvelu | 
+| Arvioija | Tarkka arviointi | Kuka vastaa |
+| Ohjaaja | Opastus | Kuka vastaa |
 | Tilaaja | Vaatimus? | Kuka vastaa |  
 | Ylläpito | Vaatimus? | Kuka vastaa | 
 
