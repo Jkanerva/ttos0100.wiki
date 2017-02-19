@@ -3,12 +3,12 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
-  * Matti Meikäläinen
-  * Matti on 27 vuotias insinööri.
-  * Matti Jyväskylän keskustassa kerrostalossa. 
-  * Hän opiskelee toista vuotta JAMK:issa. Matti on kiinnostunut koodaamisesta ja opinnot näyttäisivät sujuvan mallikaasti.
+  * Jarkko Aho
+  * Jarkko on 20 vuotias insinööri opiskelija.
+  * Jarkko asuu Oulussa. 
+  * Jarkko on ensimmäisen vuoden opiskelija ja hänellä ei ole työhistoriaa. Hän soittaa kitaraa ja harrastaa uintia. Jarkko asuu vanhempien kanssa maaseudulla.
 
-  * Arvo: Itsenäinen
+  * Arvo: Seurallinen
 
 
 ### Ryhmä/segmentti:
