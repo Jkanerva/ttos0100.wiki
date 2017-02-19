@@ -40,8 +40,6 @@ Jimi Kanerva
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-* [Profiili1](Profiili1)
-
 
 ## Sidosryhmäkuva (Stakeholder map)
 
