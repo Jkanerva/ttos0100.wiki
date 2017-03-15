@@ -15,7 +15,7 @@ Tämä on harjoitustyön etusivu
 
 * Jkanerva
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](1.0 Vaatimusmäärittely)
+* [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely)
 
 
 
