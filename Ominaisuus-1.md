@@ -33,3 +33,5 @@ Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 Uuden tervehdysviestin generointi saa kestää < 0.5 s
 Ominaisuuteen liittyvät rajaukset
+
+### Aikataulu
