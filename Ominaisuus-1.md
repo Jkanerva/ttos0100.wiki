@@ -1,7 +1,7 @@
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
-#Kuvaus
+Kuvaus
 
 
 Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
