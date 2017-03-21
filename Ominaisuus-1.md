@@ -1,5 +1,5 @@
-Ominaisuuden vastuuhenkilö: Marko Polo
-Status (Ehdotus/Hyväksytty/Hylätty)
+ # Ominaisuuden vastuuhenkilö: Marko Polo
+ # Status (Ehdotus/Hyväksytty/Hylätty)
 Kuvaus
 
 
