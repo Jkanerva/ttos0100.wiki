@@ -47,12 +47,12 @@ Jimi Kanerva
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-* [Asiakas 1]()
-* [Asiakas 2]()
-* [Asiakas 3]()
-* [Asiakas 4]()
-* [Asiakas 5]()
-* [Asiakas 6]()
+* [Asiakas 1](Asiakas 1)
+* [Asiakas 2](Asiakas 2)
+* [Asiakas 3](Asiakas 3)
+* [Asiakas 4](Asiakas 4)
+* [Asiakas 5](Asiakas 5)
+* [Asiakas 6](Asiakas 6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
