@@ -76,9 +76,8 @@ Jimi Kanerva
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Use Case 1](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
-
-[Use Case 2](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-2)
+* [Use Case 1](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
+* [Use Case 2](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-2)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
