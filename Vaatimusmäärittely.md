@@ -100,9 +100,12 @@ Jimi Kanerva
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Tehokas palvelu | Suorituskyky | Ylläpito | 
-| REQ00x | Tarkka arvionti | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Täytyy toimia vanhoissa koneissa | Suorituskyky | Ylläpito | 
+| REQ00x | Tarkka arvionti | Suorituskyky | Ylläpito | 
+| REQ00x | Sivun nopea lataus | Suorituskyky | Ylläpito | 
+| REQ00x | Täytyy toimia mobiililaitteissa | Suorituskyky | Ylläpito | 
+| REQ00x | Kestää useamman käyttäjän kuormaa | Suorituskyky | Ylläpito | 
+
 
 ### Luotettavuus?
 
