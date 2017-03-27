@@ -59,6 +59,12 @@ Jimi Kanerva
 ![](http://i.imgur.com/BqRwG4B.jpg)
 
 
+## Yleiset käyttötapaukset (General Use Cases)
+
+* [Use Case 1 (Palveluun rekisteröinti ja salasanan vaihto)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
+* [Use Case 2 (Arviointi prosessi)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-2)
+
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -68,11 +74,6 @@ Jimi Kanerva
 | GENREQ003 | Työn palautus | Käyttäminen | Ylläpito | 
 | GENREQ004 | Arviointi | Yleinen toiminta| Palvelu | 
 | GENREQ005 | Palaute | Arvostelu | Ohjaajat & arvioija | 
-
-## Yleiset käyttötapaukset (General Use Cases)
-
-* [Use Case 1 (Palveluun rekisteröinti ja salasanan vaihto)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
-* [Use Case 2 (Arviointi prosessi)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-2)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
