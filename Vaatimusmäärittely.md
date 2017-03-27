@@ -80,11 +80,11 @@ Jimi Kanerva
 
 | Id | Vaatimuksen kuvaus | kategoria  |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Ohjeistus | Arvostelu | 
-| REQ002 | Ylläpito | Ylläpito | 
-| REQ003 | Apu | Asiakaspalvelu  | 
-| REQ004 | Tekniset ongelmat  | 
-| REQ005 | Sivuston hoito | Ylläpito | 
+| REQ001 | Ohjeistus opinnäytetyön palautukseen | Käytettävyys | 
+| REQ002 | Kielen vaihto mahdollisuus  | Käytettävyys | 
+| REQ003 | Kirjautuminen palveluun | Tunnistautuminen  | 
+| REQ004 | Arvioinnin pystyy keskeyttämään | Käytettävyys |
+| REQ005 | Arvioinnista pitää saada ilmoitus | Käytettävyys | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
