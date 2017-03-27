@@ -120,14 +120,14 @@ Jimi Kanerva
 ### Tietoturva?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| REQ00x | Suojattu yhteys | Tietoturva | 
+| REQ00x | Tunnistautuminen JAMK tunnuksilla | Tietoturva |
+| REQ00x | Tekninen tietoturva | Tietoturva | 
+| REQ00x | Turvallinen tiedon hävitys | Tietoturva |
+| REQ00x | Tietojen salaaminen | Tietoturva |
+
 
 ### Käytettävyys
 
