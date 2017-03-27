@@ -47,6 +47,7 @@ Jimi Kanerva
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+![Asiakas 1](Asiakas 1)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
