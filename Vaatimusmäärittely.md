@@ -52,6 +52,11 @@ Jimi Kanerva
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
+## Sidosryhmäkuva (Stakeholder map)
+
+![](http://i.imgur.com/vvggM7R.jpg)
+
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
