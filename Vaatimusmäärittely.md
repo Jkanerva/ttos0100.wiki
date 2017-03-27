@@ -49,6 +49,8 @@ Jimi Kanerva
 
 ![](http://i.imgur.com/BqRwG4B.jpg)
 
+## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
