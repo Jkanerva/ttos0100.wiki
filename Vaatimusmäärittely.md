@@ -80,13 +80,13 @@ Jimi Kanerva
 
 ![](http://i.imgur.com/UMwoEQ5.jpg)
 
-[Use Case 1]()
+[Use Case 1](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
 
 ### 2. Arviointi prosessi
 
 ![](http://i.imgur.com/i4cCzu2.jpg)
 
-[Use Case 1]()
+[Use Case 2](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
