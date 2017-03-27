@@ -81,10 +81,15 @@ Jimi Kanerva
 | Id | Vaatimuksen kuvaus | kategoria  | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Ohjeistus opinnäytetyön palautukseen | Käytettävyys | Ohjaaja |
-| REQ002 | Kielen vaihto mahdollisuus  | Käytettävyys | Ylläpito |
+| REQ002 | Kielen vaihto mahdollisuus  | Käytettävyys | Palvelu |
 | REQ003 | Kirjautuminen palveluun | Tunnistautuminen  | Opiskelija |
 | REQ004 | Arvioinnin pystyy keskeyttämään | Käytettävyys | Palvelu |
-| REQ005 | Arvioinnista pitää saada ilmoitus | Käytettävyys | Palvelu |
+| REQ005 | Arvioinnista pitää saada ilmoituksia | Käytettävyys | Palvelu |
+| REQ006 | Käyttäjätunnuksen salasanan vaihto mahdollisuus | Käytettävyys | Palvelu |
+| REQ007 | Mahdollisuus lukea opinnäytetyötä | Käytettävyys | Palvelu |
+| REQ008 | Ohjaajan kirjautumis mahdollisuus | Tunnistautuminen | Palvelu |
+| REQ009 | Puhetunnistus | Käytettävyys | Palvelu |
+| REQ0010 | Arvioinnin suorittaminen kirjautumatta palveluun | Käytettävyys | Palvelu |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
