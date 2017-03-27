@@ -145,7 +145,7 @@ Jimi Kanerva
 
 ![](http://i.imgur.com/pOV7mvz.jpg)
 
-![Linkki Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_rL3KIQTBFhd1boiatgizzHWPGrNKrOkP.1489595625801)
+https://www.fluidui.com/editor/live/preview/p_rL3KIQTBFhd1boiatgizzHWPGrNKrOkP.1489595625801
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
