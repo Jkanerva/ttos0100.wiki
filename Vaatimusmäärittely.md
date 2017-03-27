@@ -47,6 +47,7 @@ Jimi Kanerva
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+![Sidosryhmät ja profiilikuvaukset](https://github.com/Jkanerva/ttos0100/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
