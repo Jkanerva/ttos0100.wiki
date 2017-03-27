@@ -110,11 +110,11 @@ Jimi Kanerva
 ### Luotettavuus?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| REQ00x | Palvelun täytyy tallentaa tiedot virheen sattuessa| Luotettavuus |
+| REQ00x | Tunnistautuminen palveluun JAMKin tunnuksilla | Luotettavuus |
+| REQ00x | Sähköpostivarmennus | Luotettavuus |
 
 
 ### Tietoturva?
