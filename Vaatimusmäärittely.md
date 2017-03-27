@@ -45,16 +45,17 @@ Jimi Kanerva
 6. Ohjaajilta tulee palaute työstä
 7. Opiskelija valmistuu
 
-## Asiakaspolku (Customer Journey)
-
-![](http://i.imgur.com/BqRwG4B.jpg)
-
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
 ![](http://i.imgur.com/vvggM7R.jpg)
+
+
+## Asiakaspolku (Customer Journey)
+
+![](http://i.imgur.com/BqRwG4B.jpg)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
