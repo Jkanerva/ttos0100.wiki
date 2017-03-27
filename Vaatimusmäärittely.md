@@ -78,13 +78,13 @@ Jimi Kanerva
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria  |
+| Id | Vaatimuksen kuvaus | kategoria  | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Ohjeistus opinnäytetyön palautukseen | Käytettävyys | 
-| REQ002 | Kielen vaihto mahdollisuus  | Käytettävyys | 
-| REQ003 | Kirjautuminen palveluun | Tunnistautuminen  | 
-| REQ004 | Arvioinnin pystyy keskeyttämään | Käytettävyys |
-| REQ005 | Arvioinnista pitää saada ilmoitus | Käytettävyys | 
+| REQ001 | Ohjeistus opinnäytetyön palautukseen | Käytettävyys | Ohjaaja |
+| REQ002 | Kielen vaihto mahdollisuus  | Käytettävyys | Ylläpito |
+| REQ003 | Kirjautuminen palveluun | Tunnistautuminen  | Opiskelija |
+| REQ004 | Arvioinnin pystyy keskeyttämään | Käytettävyys | Palvelu |
+| REQ005 | Arvioinnista pitää saada ilmoitus | Käytettävyys | Palvelu |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
