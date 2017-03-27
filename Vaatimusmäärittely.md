@@ -78,13 +78,13 @@ Jimi Kanerva
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria  |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Ohjeistus | Arvostelu | Ohjaajat & arvostelija | 
-| REQ002 | Ylläpito | Ylläpito | Ylläpitäjä | 
-| REQ003 | Apu | Asiakaspalvelu | Ylläpitäjä / ohjaaja | 
-| REQ004 | Tekniset ongelmat | Ylläpito | Ylläpitäjä | 
-| REQ005 | Sivuston hoito | Ylläpito | Ylläpitäjä | 
+| REQ001 | Ohjeistus | Arvostelu | 
+| REQ002 | Ylläpito | Ylläpito | 
+| REQ003 | Apu | Asiakaspalvelu  | 
+| REQ004 | Tekniset ongelmat  | 
+| REQ005 | Sivuston hoito | Ylläpito | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
