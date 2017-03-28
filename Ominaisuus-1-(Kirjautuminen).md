@@ -6,7 +6,7 @@
 
 Opiskelija pystyy kirjautumaan palveluun omilla JAMKin tunnuksilla ja kykenee palauttamaan oman opinnäytetyönsä.
 
-### Mockup kuva
+### Mockup-kuva
 
 ![]()
 
