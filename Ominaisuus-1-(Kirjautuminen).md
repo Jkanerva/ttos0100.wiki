@@ -8,7 +8,7 @@ Opiskelija pystyy kirjautumaan palveluun omilla JAMKin tunnuksilla ja kykenee pa
 
 ### Mockup-kuva
 
-![]()
+![](http://i.imgur.com/dpLFZHq.jpg)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
