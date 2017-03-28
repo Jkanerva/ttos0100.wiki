@@ -152,7 +152,7 @@ Jimi Kanerva
 | :-: | :-: |
 | [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Ominaisuus-1-(Kirjautuminen)) | Korkea |
 | [Salasanan vaihto](https://github.com/Jkanerva/ttos0100/wiki/Ominaisuus-2-(Salasanan-vaihto)) | Korkea | 
-| [Muistutus](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Matala |
+| [Muistutus](https://github.com/Jkanerva/ttos0100/wiki/Ominaisuus-3-(Muistutus)) | Matala |
 
 
 # Testauksen vaatimukset (Testing requirements)
