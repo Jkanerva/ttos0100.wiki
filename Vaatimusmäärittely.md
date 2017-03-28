@@ -59,6 +59,11 @@ Jimi Kanerva
 ![](http://i.imgur.com/BqRwG4B.jpg)
 
 
+## Viestiyhteyskaavio
+
+![](http://i.imgur.com/undefined.jpg)
+
+
 ## Yleiset käyttötapaukset (General Use Cases)
 
 * [Use Case 1 (Palveluun rekisteröinti ja salasanan vaihto)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
