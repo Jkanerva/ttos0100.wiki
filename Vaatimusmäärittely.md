@@ -150,7 +150,7 @@ Jimi Kanerva
 
 | Ominaisuus | Prioriteetti |
 | :-: | :-: |
-| [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Ominaisuus-1-(Kirjautuminen) | Korkea |
+| [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Ominaisuus-1-(Kirjautuminen)) | Korkea |
 | [Salasanan vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea | 
 | [Muistutus](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Matala |
 
