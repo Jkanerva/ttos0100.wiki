@@ -155,7 +155,7 @@ Jimi Kanerva
 | [Muistutus](https://github.com/Jkanerva/ttos0100/wiki/Ominaisuus-3-(Muistutus)) | Matala |
 
 
-# Testauksen vaatimukset (Testing requirements)
+# Testitapaukset
 
 ### Testattavuus
 
@@ -167,8 +167,3 @@ Jimi Kanerva
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
