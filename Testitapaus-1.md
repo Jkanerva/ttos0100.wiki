@@ -27,3 +27,10 @@ Käyttäjätunnukset on järjestelmään
 
 ### Testiaskeleet (Test Steps)
 
+| Step | Kuvaus | Tulos |
+|:-:|:-:|:-:|
+| Step1 | Siirrytään pääsivulle | Sivu latautuu |
+| Step2 | Käyttäjä kirjautuu | Syötetyt tiedot näkyvät |
+| Step3 | Kirjautumistiedot lähtevät | Tiedot lähtevät |
+| Step4 | Järjestelmä tutkii tietoja | Tiedot täsmäävät tietokannassa |
+| Step5 | Kirjautuminen hyväksytään | Kirjautuminen onnistui |
