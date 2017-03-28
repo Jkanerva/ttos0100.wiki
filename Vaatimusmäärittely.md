@@ -97,7 +97,6 @@ Jimi Kanerva
 
 ### Suorituskyky? (Performance)
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Täytyy toimia vanhoissa koneissa | Suorituskyky | Ylläpito | 
@@ -108,7 +107,6 @@ Jimi Kanerva
 
 
 ### Luotettavuus?
-
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
@@ -147,7 +145,6 @@ Jimi Kanerva
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
@@ -168,25 +165,7 @@ Jimi Kanerva
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
 
-
 # Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
-
