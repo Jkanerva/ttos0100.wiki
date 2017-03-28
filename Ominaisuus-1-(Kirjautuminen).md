@@ -6,10 +6,9 @@
 
 Opiskelija pystyy kirjautumaan palveluun omilla JAMKin tunnuksilla ja kykenee palauttamaan oman opinnäytetyönsä.
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Mockup kuva
 
-Use Case 1
-
+![]()
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
