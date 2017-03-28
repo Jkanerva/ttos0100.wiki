@@ -149,7 +149,7 @@ Jimi Kanerva
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 | Ominaisuus | Prioriteetti |
-| :-: | :-: | :-: |
+| :-: | :-: |
 | [Kirjautuminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea |
 | [Salasanan vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea | 
 | [Muistutus](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Matala |
