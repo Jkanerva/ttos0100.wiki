@@ -134,7 +134,7 @@ Jimi Kanerva
 ### Käytettävyys
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Yksinkertainen ulkoasu | Käytettävyys |
 | REQ00x | Ei mainoksia | Käytettävyys |
 
