@@ -19,9 +19,9 @@ Use Case 1
 
 ### Ominaisuuteen liittyvät vaatimukset
 
-* 1. Opiskelija pystyy kirjautumaan
-* 2. Ilmoitus mahdollisista virheistä esim. väärä käyttäjätunnus
-* 3. Huoltokatkot
-* 4. Valmistuneiden käyttäjien poisto
-* 5. Automaattinen kirjautuminen ulos, jos käyttäjä ei ole aktiivinen
-* 6. Käyttäjällä ei ole oikeutta muiden tileihin
+* 1 . Opiskelija pystyy kirjautumaan
+* 2 . Ilmoitus mahdollisista virheistä esim. väärä käyttäjätunnus
+* 3 . Huoltokatkot
+* 4 . Valmistuneiden käyttäjien poisto
+* 5 . Automaattinen kirjautuminen ulos, jos käyttäjä ei ole aktiivinen
+* 6 . Käyttäjällä ei ole oikeutta muiden tileihin
