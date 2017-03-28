@@ -9,6 +9,8 @@ Käyttäjä voi halutessaan vaihtaa salasanaa, jotta voi kirjautua järjestelmä
 
 ### Mockup-kuva
 
+![](http://i.imgur.com/undefined.jpg)
+
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
