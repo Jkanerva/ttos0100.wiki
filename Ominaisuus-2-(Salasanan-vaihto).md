@@ -7,6 +7,9 @@
 Käyttäjä voi halutessaan vaihtaa salasanaa, jotta voi kirjautua järjestelmään. Uudesta salasanasta tulee ilmoitus sähköpostiin, jossa se vielä varmennetaan.
 
 
+### Mockup-kuva
+
+
 ### Ominaisuuteen liittyvä käyttötapaus
 
 * [Use case 1 (Palveluun rekisteröinti ja salasanan vaihto)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
