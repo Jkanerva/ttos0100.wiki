@@ -6,14 +6,16 @@
 
 Opiskelija pystyy kirjautumaan palveluun omilla JAMKin tunnuksilla ja kykenee palauttamaan oman opinnäytetyönsä.
 
+
 ### Mockup-kuva
 
 ![](http://i.imgur.com/dpLFZHq.jpg)
 
+
 ### Mahdolliset käyttäjätarinat (User Storys)
 
 * Käyttäjänä minä pystyn hoitamaan kirjautumisen vaivatta
-* Ylläpitäjä haluaa, että kirjautuminen ei olisi haastavaa.
+* Ylläpitäjä haluaa, että kirjautuminen ei olisi haastavaa
 
 
 ### Ominaisuuteen liittyvät vaatimukset
