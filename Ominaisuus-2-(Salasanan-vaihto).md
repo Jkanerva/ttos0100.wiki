@@ -9,9 +9,7 @@ Käyttäjä voi halutessaan vaihtaa salasanaa, jotta voi kirjautua järjestelmä
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
-Use Case 1
-Use Case 2
-
+* [Use case 1 (Palveluun rekisteröinti ja salasanan vaihto)](https://github.com/Jkanerva/ttos0100/wiki/Use-Case-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
