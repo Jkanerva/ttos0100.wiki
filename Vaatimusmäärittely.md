@@ -61,7 +61,7 @@ Jimi Kanerva
 
 ## Viestiyhteyskaavio
 
-![](http://i.imgur.com/undefined.jpg)
+![](http://i.imgur.com/s8o57P2.jpg)
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
