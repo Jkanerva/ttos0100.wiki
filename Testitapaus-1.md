@@ -34,3 +34,18 @@ Käyttäjätunnukset on järjestelmään
 | Step3 | Kirjautumistiedot lähtevät | Tiedot lähtevät |
 | Step4 | Järjestelmä tutkii tietoja | Tiedot täsmäävät tietokannassa |
 | Step5 | Kirjautuminen hyväksytään | Kirjautuminen onnistui |
+
+### Huomioitava testin aikana
+
+* Kirjoitettava tiedot oikein
+
+### Testin lopputilanne (End-State)
+
+* Käyttäjän kirjautuminen onnistui
+* Käyttäjä on päävalikossa
+* Käyttäjä voi käyttää palvelua
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* Pass: Kirjautunut palveluun
+* Fail: Käyttäjä ei päässyt palveluun
