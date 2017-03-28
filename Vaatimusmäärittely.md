@@ -138,7 +138,7 @@ Jimi Kanerva
 
 ## Palvelu MockUp-prototyyppi
 
-![](http://i.imgur.com/pOV7mvz.jpg)
+![](http://i.imgur.com/dpLFZHq.jpg)
 
 [Linkki Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_rL3KIQTBFhd1boiatgizzHWPGrNKrOkP.1489595625801)
 
