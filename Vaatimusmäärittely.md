@@ -37,13 +37,17 @@ Jimi Kanerva
 
 ## Asiakastarina
 
-1. Opinnäytetyö valmis
-2. Rekisteröityy palveluun
-3. Kirjautuu sisään
-4. Opinnäytetyön palautus
-5. Palvelu arvostelee opinnäytetyön
-6. Ohjaajilta tulee palaute työstä
-7. Opiskelija valmistuu
+| NRO | Tarinan vaiheet |
+|:-:|:-:|
+| 1. | Opinnäytetyö valmis |
+| 2. | Rekisteröityy palveluun |
+| 3. | Kirjautuu sisään |
+| 4. | Opinnäytetyön palautus |
+| 5. | Palvelu arvostelee opinnäytetyön |
+| 6. | Ohjaajilta tulee palaute työstä |
+| 7. | Opiskelija valmistuu |
+
+Onni Opiskelijan opinnäytetyö valmistuu ja Onni kuulee uudesta järjestelmästä, joka arvioi opinnäytetöitä. Onni aikoo rekisteröityä palveluun omilla tunnuksillaan ja kirjautuu heti sisään järjestelmään. Onnilla on opinnäytetyö valmiina arvioitavaksi ja hän lähettää työn järjestelmän arviointiin. Onni seuraa palvelusta opinnäytetyön arvioinnin etenemistä ja hän saa kuulla palautetta työstä, joka ei ole niin merkityksellistä. Järjestelmä hyväksyy opinnäytetyön ja Onni valmistuu.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
