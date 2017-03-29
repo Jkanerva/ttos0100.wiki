@@ -43,10 +43,10 @@ Järjestelmä ilmoittaa väärästä käyttäjätunnuksesta tai että käyttäj�
 Järjestelmä ilmoittaa opinnäytetyön väärästä formaatista
 
 
-###Lopputulos
+### Lopputulos
 
 Opinnäytetyön arviointi on onnistunut
 
-###Käyttötiheys
+### Käyttötiheys
 
 Muutoksia tehdään viikoittain
