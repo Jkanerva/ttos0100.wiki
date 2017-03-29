@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusmäärittely#Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusmäärittely#Sidosryhmät ja profiilikuvaukset)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusmäärittely#Sidosryhmät ja profiilikuvaukset))
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
