@@ -11,7 +11,7 @@
 
 * [Asiakaspolku](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
 
-* [Yleinen käyttötapaus](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
