@@ -159,10 +159,10 @@ Jimi Kanerva
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Id | Testaukset | kategoria |
+|:-:|:-:|:-:|
+| REQ00x | [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-1) | Testattavuus |
+| REQ00x | [Salasanan vaihto](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-1) | Testattavuus |
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
