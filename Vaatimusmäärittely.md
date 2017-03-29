@@ -164,6 +164,6 @@ Jimi Kanerva
 | Testi1 | [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-1) | Testattavuus |
 | Testi2 | [Opinnäytetyön lähettäminen](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-2) | Testattavuus |
 | Testi3 | [Kielten toimivuus](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-3) | Testattavuus |
-| Testi4 | [](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-4) | Testattavuus | Kuka vastaa | 
-| Testi5 | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Testi4 | [Järjestelmän työtilat](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-4) | Testattavuus | 
+| Testi5 | [Opinnäytetyön poisto](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-5) | Testattavuus |
 
