@@ -1,24 +1,23 @@
-### Testitapaus ID : TCID1000
+### Testitapaus ID : TCID1200
 
-* Testitapauksen suunnittelija: Pekka
-* Testitapauksen hyväksyjä: Martti
+* Testitapauksen suunnittelija: Martti
+* Testitapauksen hyväksyjä: Roope
 * Luontipvm: 28.3.2017
 
 
 ### Päivityshistoria
 
-* Versio 0.1 - 28.3.2017 - - Pekka - Testitapaus luotu
+* Versio 0.1 - 28.3.2017 - - Martti - Testitapaus luotu
 
 
 ### Testitapauksen kuvaus
 
-Testauksena on kirjautuminen palveluun
+Testauksena on järjestelmän kielten toimivuus
 
 
 ### Lähde testille
 
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi palauttaa työn
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi arvioida työtä
+* Järjestelmän tulee toimia Suomeksi, englanniksi ja ruotsiksi
 
 
 ### Alkutilanne (Pre-state):
@@ -29,23 +28,21 @@ Käyttäjätunnukset on järjestelmään
 
 | Step | Kuvaus | Tulos |
 |:-:|:-:|:-:|
-| Step1 | Siirrytään pääsivulle | Sivu latautuu |
-| Step2 | Käyttäjä kirjautuu | Syötetyt tiedot näkyvät |
-| Step3 | Kirjautumistiedot lähtevät | Tiedot lähtevät |
-| Step4 | Järjestelmä tutkii tietoja | Tiedot täsmäävät tietokannassa |
-| Step5 | Kirjautuminen hyväksytään | Kirjautuminen onnistui |
+| Step1 | Käyttäjä kirjautuu palveluun | Sivu latautuu |
+| Step2 | Käyttäjä valitsee kieleksi englannin | Kieli muuttuu englanniksi |
+| Step3 | Käyttäjä valitsee kieleksi ruotsin | Kieli muuttuu ruotsiksi |
+| Step4 | Käyttäjä valitsee kieleksi suomen | Kieli muuttuu suomeksi |
+| Step5 | Käyttäjä käy läpi järjestelmää | Kielet ovat vaihtuneet joka kerta |
 
 ### Huomioitava testin aikana
 
-* Kirjoitettava tiedot oikein
+* Suomi oletuskielenä
 
 ### Testin lopputilanne (End-State)
 
-* Käyttäjän kirjautuminen onnistui
-* Käyttäjä on päävalikossa
-* Käyttäjä voi käyttää palvelua
+* Kielen vaihtuminen järjestelmässä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* Pass: Kirjautunut palveluun
-* Fail: Käyttäjä ei päässyt palveluun
+* Pass: Kieli vaihtuu vaihdettaessa
+* Fail: Kieli ei vaihdu jostain syystä
