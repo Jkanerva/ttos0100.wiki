@@ -1,43 +1,43 @@
-### Testitapaus ID : TCID1000
+### Testitapaus ID : TCID1100
 
-* Testitapauksen suunnittelija: Pekka
-* Testitapauksen hyväksyjä: Martti
+* Testitapauksen suunnittelija: Matti
+* Testitapauksen hyväksyjä: Pate
 * Luontipvm: 28.3.2017
 
 
 ### Päivityshistoria
 
-* Versio 0.1 - 28.3.2017 - - Pekka - Testitapaus luotu
+* Versio 0.1 - 28.3.2017 - - Matti - Testitapaus luotu
 
 
 ### Testitapauksen kuvaus
 
-Testauksena on kirjautuminen palveluun
+Testauksena on opinnäytetyön lähettäminen järjestelmään
 
 
 ### Lähde testille
 
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi palauttaa työn
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi arvioida työtä
+* Käyttäjä syöttää järjestelmään opinnäytetyönsä
+* Käyttäjän on laitettava opinnäytetyö arvioitavaksi
 
 
 ### Alkutilanne (Pre-state):
 
-Käyttäjätunnukset on järjestelmään
+Käyttäjän tulee kirjautua järjestelmään käyttäjätunniksilla
 
 ### Testiaskeleet (Test Steps)
 
 | Step | Kuvaus | Tulos |
 |:-:|:-:|:-:|
-| Step1 | Siirrytään pääsivulle | Sivu latautuu |
-| Step2 | Käyttäjä kirjautuu | Syötetyt tiedot näkyvät |
-| Step3 | Kirjautumistiedot lähtevät | Tiedot lähtevät |
-| Step4 | Järjestelmä tutkii tietoja | Tiedot täsmäävät tietokannassa |
-| Step5 | Kirjautuminen hyväksytään | Kirjautuminen onnistui |
+| Step1 | Siirrytään opinnäytetyön palautukseen | Sivu latautuu |
+| Step2 | Käyttäjä syöttää työn | Syötetyt tiedot näkyvät |
+| Step3 | Opinnäytetyö lähetetään | Työ lähtettyy |
+| Step4 | Järjestelmä tutkii työtä | Opinnäytetyö järjestelmässä |
+| Step5 | Järjestelmä kuittaa työn | Käyttäjälle tulee ilmoitus vastaanotosta |
 
 ### Huomioitava testin aikana
 
-* Kirjoitettava tiedot oikein
+* Opinnäytetyö täytyy olla oikeassa formaatissa
 
 ### Testin lopputilanne (End-State)
 
@@ -47,5 +47,5 @@ Käyttäjätunnukset on järjestelmään
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* Pass: Kirjautunut palveluun
-* Fail: Käyttäjä ei päässyt palveluun
+* Pass: Käyttäjän opinnäytetyö on järjestelmässä
+* Fail: Käyttäjän opinnäytetyötä ei lähetetty
