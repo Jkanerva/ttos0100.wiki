@@ -40,10 +40,10 @@ Järjestelmä ilmoittaa väärästä käyttäjätunnuksesta tai että käyttäj�
 Järjestelmä ilmoittaa huonosta salasanasta ja pyytää vaihtamaan salasanan uuteen
 
 
-###Lopputulos
+### Lopputulos
 
 Käyttäjän tiedot päivitetty järjestelmään ja salasanan vaihto on onnistunut
 
-###Käyttötiheys
+### Käyttötiheys
 
 Muutoksia tehdään viikoittain
