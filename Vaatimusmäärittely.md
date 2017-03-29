@@ -161,9 +161,9 @@ Jimi Kanerva
 
 | Id | Testaukset | kategoria |
 |:-:|:-:|:-:|
-| REQ00x | [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-1) | Testattavuus |
-| REQ00x | [Salasanan vaihto](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-1) | Testattavuus |
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Testi1 | [Kirjautuminen](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-1) | Testattavuus |
+| Testi2 | [Salasanan vaihto](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-2) | Testattavuus |
+| Testi3 | [Kielten toimivuus](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-3) | Testattavuus |
+| Testi4 | [](https://github.com/Jkanerva/ttos0100/wiki/Testitapaus-4) | Testattavuus | Kuka vastaa | 
+| Testi5 | Vaatimus? | Testattavuus | Kuka vastaa | 
 
