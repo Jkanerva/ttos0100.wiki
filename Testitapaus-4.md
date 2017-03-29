@@ -1,24 +1,23 @@
-### Testitapaus ID : TCID1000
+### Testitapaus ID : TCID1300
 
-* Testitapauksen suunnittelija: Pekka
-* Testitapauksen hyväksyjä: Martti
+* Testitapauksen suunnittelija: Mika
+* Testitapauksen hyväksyjä: Simo
 * Luontipvm: 28.3.2017
 
 
 ### Päivityshistoria
 
-* Versio 0.1 - 28.3.2017 - - Pekka - Testitapaus luotu
+* Versio 0.1 - 28.3.2017 - - Mika - Testitapaus luotu
 
 
 ### Testitapauksen kuvaus
 
-Testauksena on kirjautuminen palveluun
+Testauksena on järjestelmän työtilat
 
 
 ### Lähde testille
 
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi palauttaa työn
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi arvioida työtä
+* Käyttäjä pystyy seuraamaan opinnäytetyö arviointia
 
 
 ### Alkutilanne (Pre-state):
@@ -30,22 +29,21 @@ Käyttäjätunnukset on järjestelmään
 | Step | Kuvaus | Tulos |
 |:-:|:-:|:-:|
 | Step1 | Siirrytään pääsivulle | Sivu latautuu |
-| Step2 | Käyttäjä kirjautuu | Syötetyt tiedot näkyvät |
-| Step3 | Kirjautumistiedot lähtevät | Tiedot lähtevät |
-| Step4 | Järjestelmä tutkii tietoja | Tiedot täsmäävät tietokannassa |
-| Step5 | Kirjautuminen hyväksytään | Kirjautuminen onnistui |
+| Step2 | Käyttäjä vaihtaa työtilaa | Työtila vaihtuu |
+| Step3 | Käyttäjä vertailee työtiloja | Vertailu |
+| Step4 | Työtilat toimivat | Kaikki on OK |
+| Step5 | Kirjautuu ulos | Kirjautui ulos |
 
 ### Huomioitava testin aikana
 
-* Kirjoitettava tiedot oikein
+* Työtilojen tulee toimia moitteetta
 
 ### Testin lopputilanne (End-State)
 
 * Käyttäjän kirjautuminen onnistui
-* Käyttäjä on päävalikossa
-* Käyttäjä voi käyttää palvelua
+* Käyttäjä onnistui vaihtamaan työtiloja
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* Pass: Kirjautunut palveluun
-* Fail: Käyttäjä ei päässyt palveluun
+* Pass: Työtilojen vaihto onnistuneesti
+* Fail: Työtilat eivät vaihtuneet oikein
