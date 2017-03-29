@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusmäärittely#Asiakastarina)
+* [Asiakastarina](https://github.com/Jkanerva/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
