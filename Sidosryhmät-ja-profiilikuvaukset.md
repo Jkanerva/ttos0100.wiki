@@ -14,12 +14,18 @@ Pitävät palvelun kannattavana, koska palvelu on riippuvainen asiakkaista. Palv
 
 
 ## Ylläpito
+
 Pitää palvelua ajantasalla.
 
 ## Ohjaajat
+
 Antavat palautetta ja neuvoja opinnäytetyön korjaamiseen.
 
 ## Tilaajat
 
+Kiinnostuneita tuotteesta
+
 ## Vertaisarvioijat
+
+Arvioivat opinnäytetyötä
 
