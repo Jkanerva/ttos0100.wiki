@@ -1,51 +1,47 @@
-### Testitapaus ID : TCID1000
+### Testitapaus ID : TCID1400
 
-* Testitapauksen suunnittelija: Pekka
-* Testitapauksen hyväksyjä: Martti
+* Testitapauksen suunnittelija: Masa
+* Testitapauksen hyväksyjä: Juho
 * Luontipvm: 28.3.2017
 
 
 ### Päivityshistoria
 
-* Versio 0.1 - 28.3.2017 - - Pekka - Testitapaus luotu
+* Versio 0.1 - 28.3.2017 - - Masa - Testitapaus luotu
 
 
 ### Testitapauksen kuvaus
 
-Testauksena on kirjautuminen palveluun
+Testauksena on opinnäytetyön poistaminen järjestelmästä
 
 
 ### Lähde testille
 
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi palauttaa työn
-* Käyttäjä kirjautuu järjestelmään ennenkuin hän voi arvioida työtä
+* Oppilaan tulee pystyä poistamaan oma opinnäytetyö järjestelmästä
 
 
 ### Alkutilanne (Pre-state):
 
-Käyttäjätunnukset on järjestelmään
+Opinnäytetyö tulee olla järjestelmässä
 
 ### Testiaskeleet (Test Steps)
 
 | Step | Kuvaus | Tulos |
 |:-:|:-:|:-:|
-| Step1 | Siirrytään pääsivulle | Sivu latautuu |
-| Step2 | Käyttäjä kirjautuu | Syötetyt tiedot näkyvät |
-| Step3 | Kirjautumistiedot lähtevät | Tiedot lähtevät |
-| Step4 | Järjestelmä tutkii tietoja | Tiedot täsmäävät tietokannassa |
-| Step5 | Kirjautuminen hyväksytään | Kirjautuminen onnistui |
+| Step1 | Kirjautuu sisään järjestelmään | Sivu latautuu |
+| Step2 | Käyttäjä siirtyy työn poistoon | Sivu latautuu |
+| Step3 | Poistaa työn | Palvelu kysyy haluatko poistaa |
+| Step4 | Käyttäjä kuittaa | Poisto onnistui |
+| Step5 | Kirjautuu ulos järjestelmästä | Kirjautui ulos |
 
-### Huomioitava testin aikana
-
-* Kirjoitettava tiedot oikein
 
 ### Testin lopputilanne (End-State)
 
-* Käyttäjän kirjautuminen onnistui
-* Käyttäjä on päävalikossa
-* Käyttäjä voi käyttää palvelua
+* Vanha opinnäytetyö on poistettu
+* Uuden opinnäytetyö version voi laittaa vanhan tilalle
+
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* Pass: Kirjautunut palveluun
-* Fail: Käyttäjä ei päässyt palveluun
+* Pass: Opinnäytetyön poistaminen
+* Fail: Opinnäytetyön poistaminen ei onnistu
